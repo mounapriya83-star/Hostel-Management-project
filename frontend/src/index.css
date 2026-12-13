@@ -13,15 +13,15 @@
   font-synthesis: none;
   text-rendering: optimizeLegibility;
 
-  --purple: #7652c8;
-  --purple-dark: #5e3eaa;
+  --purple: #8cd8e3;
+  --purple-dark: #b5cbe8;
   --purple-light: #f0eafb;
   --background: #f8f7fc;
   --white: #ffffff;
   --text: #302744;
   --muted: #827b91;
   --border: #e8e2f0;
-  --danger: #d94b62;
+  --danger: #c20d0d;
 }
 
 body {
@@ -70,9 +70,9 @@ button {
   border-radius: 8px;
   background: linear-gradient(
     135deg,
-    #9b72e8 0%,
-    #7652c8 50%,
-    #5e3eaa 100%
+    #72bde8 0%,
+    #8acbd9 50%,
+    #b19edd 100%
   );
   color: var(--white);
   font-weight: 600;
@@ -81,9 +81,9 @@ button {
   &:hover {
     background: linear-gradient(
       135deg,
-      #865bd6 0%,
-      #6845b8 50%,
-      #4d318f 100%
+      #d65bd2 0%,
+      #b8457f 50%,
+      #8f317e 100%
     );
   }
 
@@ -97,7 +97,7 @@ button.secondary {
   color: var(--purple-dark);
 
   &:hover {
-    background: #e3d8f8;
+    background: #c8c6cb;
   }
 }
 
