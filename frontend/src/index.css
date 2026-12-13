@@ -300,15 +300,3 @@ tr:hover td {
   }
 }
 
-/* ===== HOSTEL BACKGROUND IMAGE ===== */
-
-#root {
-    min-height: 100vh;
-}
-body {
-    background-image: url("/hostel.jpg.png");
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-    background-attachment: fixed;
-}
